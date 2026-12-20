@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://dazzling-toffee-fbb259.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-2f3df5?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://wakeupinsane.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-2f3df5?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/prashantsingh7978/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:prashantsingh7978@gmail.com"><img src="https://img.shields.io/badge/Email-ff4f9b?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
@@ -49,7 +49,7 @@
 
 ### Side projects
 
-- **[Portfolio](https://dazzling-toffee-fbb259.netlify.app/)**: a scroll story built with React and Framer Motion, with a stippled portrait drawn on canvas ([code](https://github.com/Prashant-Singh79/react-portfolio))
+- **[Portfolio](https://wakeupinsane.netlify.app/)**: a scroll story built with React and Framer Motion, with a stippled portrait drawn on canvas ([code](https://github.com/Prashant-Singh79/react-portfolio))
 - **CartTracker**: a React Native app for food-cart billing and profit, with Bluetooth receipt printing
 
 ---
